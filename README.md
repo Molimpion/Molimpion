@@ -25,6 +25,6 @@ Priorizo a qualidade e a manutenibilidade do software, aplicando **Clean Code**,
 [![Ferramentas](https://skillicons.dev/icons?i=linux,git,github,githubactions,docker,aws,prometheus,grafana)](https://skillicons.dev)
 
 ### Aprendendo
-[![Aprendendo](https://skillicons.dev/icons?i=kubernetes)](https://skillicons.dev)
+[![Aprendendo](https://skillicons.dev/icons?i=kubernetes,rust)](https://skillicons.dev)
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=007ACC&height=120&section=footer"/>
