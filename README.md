@@ -1,30 +1,28 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=007ACC&height=120&section=header"/>
 
-# *Manoel Olímpio De Melo Neto*
+# Manoel Olímpio
 
-Software Engineer · Recife, Pernambuco · Brasil
+Backend Developer · Recife, PE
 
----
+Construo APIs em TypeScript/Node.js com foco em arquitetura limpa, testes e observabilidade — e integro LLMs quando o problema pede.
 
-**Software Engineer** dedicado à construção de APIs estruturadas, seguras e eficientes, sempre guiado pela resolução prática de problemas.
+### O que faço
+- **APIs** — arquitetura em camadas e hexagonal, PostgreSQL, Prisma/TypeORM
+- **Assíncrono** — filas e cache com Redis + BullMQ
+- **Qualidade** — testes unitários e de integração, CI com GitHub Actions
+- **Operação** — Docker, Prometheus/Grafana, Sentry
+- **IA aplicada** — RAG, agentes multi-step, OCR, servidores MCP
 
-Priorizo a qualidade e a manutenibilidade do software, aplicando **Clean Code**, princípios **SOLID** e padrões como **MVC** e **Arquitetura Hexagonal**. Estruturo APIs em camadas, com testes unitários e de integração e pipelines de **CI** para garantir confiabilidade e refatoração segura. Tenho experiência no design de integrações com bancos relacionais (**PostgreSQL**, **MySQL**), uso de ORMs modernos (**Prisma**, **TypeORM**), cache e filas com **Redis** e **BullMQ**, observabilidade com **Prometheus**, **Grafana** e **Sentry** e containerização com **Docker** e **Docker Compose**. Também desenvolvo soluções com **IA aplicada**, integrando LLMs (Claude, OpenAI, Gemini) em pipelines de **RAG**, agentes multi-step e extração de documentos com **OCR**. No dia a dia, uso ferramentas como Claude Code como apoio ao desenvolvimento, mantendo o raciocínio crítico e a responsabilidade sobre as decisões de arquitetura.
+### Projetos em destaque
+- [**api-notificacoes**](LINK) — API de notificações multi-canal com filas, retry e métricas
+- [**mcp-adrs**](LINK) — servidor MCP que dá a agentes de IA acesso aos ADRs de um repositório
+- [**Cais**](LINK) — <uma linha sobre o problema que resolve>
 
----
+### Stack
+[![Stack](https://skillicons.dev/icons?i=ts,js,py,java,nodejs,express,react,next,spring,prisma,postgres,mysql,mongodb,redis,jest,vitest,docker,githubactions,aws,prometheus,grafana,linux,git&perline=12)](https://skillicons.dev)
 
-### Linguagens
-[![Linguagens](https://skillicons.dev/icons?i=ts,js,py,java)](https://skillicons.dev)
+**Aprendendo:** [![Aprendendo](https://skillicons.dev/icons?i=kubernetes,rust)](https://skillicons.dev)
 
-### Frameworks e Bibliotecas
-[![Frameworks](https://skillicons.dev/icons?i=react,next,nodejs,express,spring,prisma,jest,vitest)](https://skillicons.dev)
-
-### Banco de Dados
-[![Banco de Dados](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)](https://skillicons.dev)
-
-### Ferramentas e Plataformas
-[![Ferramentas](https://skillicons.dev/icons?i=linux,git,github,githubactions,docker,aws,prometheus,grafana)](https://skillicons.dev)
-
-### Aprendendo
-[![Aprendendo](https://skillicons.dev/icons?i=kubernetes,rust)](https://skillicons.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](LINK) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:SEU@EMAIL)
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=007ACC&height=120&section=footer"/>
