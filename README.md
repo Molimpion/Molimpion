@@ -6,7 +6,6 @@ Software Engineer · Recife, PE
 
 Construo APIs e sistemas backend pensados pra durar: arquitetura em camadas, testes, filas e observabilidade. Atualmente desenvolvendo na **UPE**.
 
-🔎 **Aberto a vagas backend ou fullstack** (Recife ou remoto).
 
 ### Projetos em destaque
 - [**mcp-adrs**](LINK) — dá a agentes de IA acesso às decisões de arquitetura (ADRs) de um repositório, pra que sugiram código coerente com o que o time já decidiu
