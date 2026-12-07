@@ -2,26 +2,26 @@
 
 # Manoel Olímpio
 
-Backend Developer · Recife, PE
+Backend developer · Recife, PE
 
-Construo APIs em TypeScript/Node.js com foco em arquitetura limpa, testes e observabilidade — e integro LLMs quando o problema pede.
+Construo APIs em TypeScript/Node.js pensadas pra durar: arquitetura em camadas, testes, filas e observabilidade. Hoje sou estagiário de desenvolvimento na **UPE** e me formo em ADS pelo **Senac** em dez/2026.
 
-### O que faço
-- **APIs** — arquitetura em camadas e hexagonal, PostgreSQL, Prisma/TypeORM
-- **Assíncrono** — filas e cache com Redis + BullMQ
-- **Qualidade** — testes unitários e de integração, CI com GitHub Actions
-- **Operação** — Docker, Prometheus/Grafana, Sentry
-- **IA aplicada** — RAG, agentes multi-step, OCR, servidores MCP
+🔎 **Aberto a vagas júnior backend ou fullstack** (Recife ou remoto).
 
 ### Projetos em destaque
-- [**api-notificacoes**](LINK) — API de notificações multi-canal com filas, retry e métricas
-- [**mcp-adrs**](LINK) — servidor MCP que dá a agentes de IA acesso aos ADRs de um repositório
-- [**Cais**](LINK) — <uma linha sobre o problema que resolve>
+- [**mcp-adrs**](LINK) — dá a agentes de IA acesso às decisões de arquitetura (ADRs) de um repositório, pra que sugiram código coerente com o que o time já decidiu
+- [**api-notificacoes**](LINK) — envia notificações por vários canais sem perder mensagens quando um provedor falha: fila, retry e métricas
+- [**Cais**](LINK) — <o problema que resolve, em uma linha>
 
-### Stack
-[![Stack](https://skillicons.dev/icons?i=ts,js,py,java,nodejs,express,react,next,spring,prisma,postgres,mysql,mongodb,redis,jest,vitest,docker,githubactions,aws,prometheus,grafana,linux,git&perline=12)](https://skillicons.dev)
+### O que eu uso
+- **APIs** — Node.js, Express, PostgreSQL, Prisma/TypeORM, arquitetura hexagonal
+- **Assíncrono** — Redis + BullMQ
+- **Qualidade e operação** — Jest/Vitest, GitHub Actions, Docker, Prometheus/Grafana
+- **IA aplicada** — RAG, agentes multi-step, OCR, MCP
 
-**Aprendendo:** [![Aprendendo](https://skillicons.dev/icons?i=kubernetes,rust)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=ts,py,java,nodejs,react,next,spring,postgres,redis,docker,githubactions,aws&perline=12)](https://skillicons.dev)
+
+**Aprendendo:** Kubernetes · Rust
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](LINK) [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:SEU@EMAIL)
 
