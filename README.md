@@ -10,7 +10,7 @@
 
 - 2 anos desenvolvendo aplicações full stack, hoje como estagiário de desenvolvimento na **UPE**.
 - Uso IA aplicada a problemas reais, integrando LLMs a sistemas e automações.
-- Estive à frente de toda a parte técnica dos projetos da faculdade: stack, arquitetura, revisão de código e correções.
+- Nos projetos da faculdade, estive do primeiro commit ao deploy, cuidando de cada decisão no caminho.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/folder-code-dark.svg"/><img src="./assets/icons/folder-code-light.svg" height="22" align="top" alt=""/></picture> Projetos
 
