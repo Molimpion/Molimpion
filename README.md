@@ -28,7 +28,3 @@
 -  [**Syngate**](https://github.com/Molimpion/Syngate-BackEnd): controle de acesso físico com RFID e ESP32; valida cartão, turno e perfil em tempo real e atualiza o painel ao vivo. Node.js, TypeScript, PostgreSQL, Redis, Socket.IO, AWS.
 -  [**S.O.R.O**](https://github.com/Molimpion/S.O.R.O-BackEnd): gestão de ocorrências feita para o Corpo de Bombeiros de PE, com perfis de acesso, auditoria, KPIs e relatórios. Node.js, TypeScript, PostgreSQL, Sentry, Prometheus + Grafana.
 -  [**Cais**](https://github.com/Molimpion/cais-api): conecta startups do Porto Digital a mentores e investidores anjo por afinidade de tese, com score explicável. Next.js, Express, Redis + BullMQ, FastAPI.
-
-<p align="center">
-  <em>Estudando, construindo e entendendo como as coisas funcionam de verdade.</em>
-</p>
