@@ -9,9 +9,8 @@
 ### 📌 Sobre mim
 
 - 2 anos desenvolvendo aplicações full stack, hoje como estagiário de desenvolvimento na **UPE**.
-- Uso IA em problemas reais: no estágio, fiz um gerador de relatórios que lê dados, monta gráficos e escreve a análise com LLM.
-- Lidero tecnicamente os projetos da faculdade: escolho a stack, defino a arquitetura e reviso os PRs do time.
-- Aberto a oportunidades como Software Engineer.
+- Uso IA aplicada a problemas reais, integrando LLMs a sistemas e automações.
+- Estive à frente de todas as frentes técnicas dos projetos da faculdade: stack, arquitetura, revisão de código e correções.
 
 ### 📌 Projetos
 
