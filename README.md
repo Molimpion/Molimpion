@@ -5,11 +5,11 @@
 Desenvolvo aplicações de ponta a ponta, com foco em backend sólido e em IA aplicada a problemas reais. Atualmente desenvolvendo na **UPE**.
 
 ### Projetos em destaque
-- [**mcp-adrs**](LINK) — dá a agentes de IA acesso às decisões de arquitetura (ADRs) de um repositório, pra que sugiram código coerente com o que o time já decidiu
-- [**api-notificacoes**](LINK) — envia notificações por vários canais sem perder mensagens quando um provedor falha: fila, retry e métricas
-- [**Cais**](LINK) — <o problema que resolve, em uma linha>
+- [**Syngate**](https://github.com/Molimpion/Syngate-BackEnd) — controle de acesso físico com RFID e ESP32: valida cartão, turno e perfil em tempo real, registra auditoria e atualiza o painel ao vivo
+- [**S.O.R.O**](https://github.com/Molimpion/S.O.R.O-BackEnd) — gestão de ocorrências feita para o Corpo de Bombeiros de PE: perfis de acesso, auditoria, KPIs e relatórios, com observabilidade de ponta a ponta
+- [**Cais**](https://github.com/Molimpion/cais-api) — conecta startups do Porto Digital a mentores e investidores anjo por afinidade de tese, com score explicável e reunião com pauta
 
 <p align="center">
-  <code>Kotlin</code> • <code>Java</code> • <code>Spring</code> • <code>Kafka</code> • <code>PostgreSQL</code><br/>
-  <code>Cloudflare</code> • <code>AWS</code> • <code>GCP</code> • <code>Distributed Systems</code>
+  <code>TypeScript</code> • <code>Node.js</code> • <code>React</code> • <code>Next.js</code> • <code>Python</code><br/>
+  <code>PostgreSQL</code> • <code>Redis</code> • <code>Docker</code> • <code>AWS</code>
 </p>
