@@ -8,7 +8,7 @@
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/graduation-cap-dark.svg"/><img src="./assets/icons/graduation-cap-light.svg" height="22" align="top" alt=""/></picture> Sobre mim
 
-- 2 anos desenvolvendo aplicações full stack, hoje como estagiário de desenvolvimento na **UPE**.
+- 2 anos desenvolvendo aplicações full stack, hoje como **AI Builder** na **Extreme Group**, criando soluções e automações com IA.
 - Uso IA aplicada a problemas reais, integrando LLMs a sistemas e automações.
 - Foco em construir software bem estruturado: que funciona, escala e continua fácil de mudar.
 
