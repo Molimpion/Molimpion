@@ -8,8 +8,8 @@
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/graduation-cap-dark.svg"/><img src="./assets/icons/graduation-cap-light.svg" height="22" align="top" alt=""/></picture> Sobre mim
 
-- 2 anos desenvolvendo aplicações full stack, hoje como **AI Builder** na **Extreme Group**, criando soluções e automações com IA.
-- Uso IA aplicada a problemas reais, integrando LLMs a sistemas e automações.
+- 2 anos desenvolvendo aplicações full stack, de ponta a ponta, da concepção ao deploy.
+- Uso IA como ferramenta de engenharia: integro LLMs a sistemas e automatizo fluxos de desenvolvimento.
 - Foco em construir software bem estruturado: que funciona, escala e continua fácil de mudar.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/folder-code-dark.svg"/><img src="./assets/icons/folder-code-light.svg" height="22" align="top" alt=""/></picture> Projetos
