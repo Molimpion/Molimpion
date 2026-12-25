@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/capa.png" alt="Manoel Olímpio — Software Engineer"/>
+<img width="100%" src="./assets/capa-extreme.png" alt="Manoel Olímpio — Software Engineer"/>
 
 <p align="center">
   <em>Construindo, quebrando e entendendo como as coisas funcionam de verdade.</em>
